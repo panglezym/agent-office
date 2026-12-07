@@ -1,0 +1,35 @@
+{
+  "schema": "agent-office/brief-v1",
+  "task": "Prepare the November sales update",
+  "source": "Ask My Data v0.1.0 \u00b7 orders.csv \u00b7 November 2026 \u00b7 rows 6\u201310",
+  "orders": [
+    {
+      "id": "O05",
+      "paid": 4100,
+      "refund": 300
+    },
+    {
+      "id": "O06",
+      "paid": 2700,
+      "refund": 200
+    },
+    {
+      "id": "O07",
+      "paid": 5600,
+      "refund": 700
+    },
+    {
+      "id": "O08",
+      "paid": 2700,
+      "refund": 800
+    },
+    {
+      "id": "O09",
+      "paid": 4700,
+      "refund": 500
+    }
+  ],
+  "paid": 19800,
+  "refund": 700,
+  "target": 18000
+}
