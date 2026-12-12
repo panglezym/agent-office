@@ -2,7 +2,7 @@
 
 Run a small reporting team locally. Follow each handoff, correct a faulty input and see which steps have to run again.
 
-**[Live demo](https://panglezym.github.io/agent-office/)** · [Download offline](https://github.com/panglezym/agent-office/releases/download/v0.1.0/agent-office.html) · [Input example](examples/brief.json)
+**[Live demo](https://panglezym.github.io/agent-office/)** · [Download offline](https://github.com/panglezym/agent-office/releases/download/v0.1.1/agent-office.html) · [Input example](examples/brief.json)
 
 ![A reviewer finds a refund discrepancy and holds the report](docs/preview.png)
 
@@ -50,3 +50,7 @@ Run `node --test tests/*.test.js` to check invalidation, validation, history and
 ## License
 
 Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use requires separate permission from [panglezym](https://github.com/panglezym). [Request a commercial license](https://github.com/panglezym/agent-office/issues/new?title=Commercial%20license%20inquiry) with a brief, non-confidential description of the intended use.
+
+## More from the same author
+
+[Inspect a failed run](https://panglezym.github.io/agent-autopsy/) · [Follow @panglezym on GitHub](https://github.com/panglezym)
